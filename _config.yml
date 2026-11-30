@@ -5,3 +5,10 @@ markdown: kramdown
 theme: null
 plugins: []
 permalink: pretty
+
+# Set to false to restore the full site
+maintenance: true
+
+exclude:
+  - index_old.html
+  - README.md
